@@ -1,5 +1,5 @@
 # 1. Escopo do Projeto
-Criar um módulo dentro do SUAP para registrar e acompanhar casos de indisciplina no IFPI, simplificar o registro, o acompanhamento e a geração de relatórios.
+Um módulo dentro do SUAP para registrar e acompanhar casos de indisciplina no IFPI, simplificar o registro, o acompanhamento e a geração de relatórios.
 Facilita o trabalho dos servidores e dá *transparência* para alunos e responsáveis.
 
 ---
