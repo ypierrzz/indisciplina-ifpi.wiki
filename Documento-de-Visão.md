@@ -1,58 +1,113 @@
-# 1. Escopo do Projeto
-Um módulo dentro do SUAP para registrar e acompanhar casos de indisciplina no IFPI, simplificar o registro, o acompanhamento e a geração de relatórios.
-Facilita o trabalho dos servidores e dá *transparência* para alunos e responsáveis.
+# Documento de Visão: Módulo de Indisciplina IFPI
+
+## 1. Escopo do Projeto
+
+Este documento descreve o escopo de um novo módulo a ser integrado ao SUAP (Sistema Unificado de Administração Pública) para o IFPI. O objetivo é **registrar e acompanhar casos de indisciplina**, simplificando os processos de registro, acompanhamento e geração de relatórios.
+
+A solução visa facilitar o trabalho dos servidores (professores, coordenação, direção) e aumentar a transparência para alunos e seus responsáveis.
 
 ---
 
-# 2. Problema
-## 2.1 Instrução do Problema
-| | |
-|---|---|
-| *O problema é* | O registro de indisciplina não é muito organizado, funciona de forma lenta e burocrática. |
-| *O que afeta* | Professores, coordenação, direção, alunos e pais. |
-| *O impacto do problema é* | Falta de controle, perda de informações e pais sem saber o que aconteceu. |
-| *Uma solução seria* | Um sistema no SUAP que registre de forma simples, mostre o histórico e gere relatórios prontos para assinatura. |
+## 2. Problema
 
-## 2.2 Problemas a serem resolvidos
-| *Problema* | *Descrição* |
-|---|---|
-| Falta de centralização | Cada professor registra de um jeito diferente. |
-| Comunicação ruim | Pais e alunos não acompanham as ocorrências. |
-| Processo lento | Demora para resolver e formalizar os casos. |
+### 2.1 Instrução do Problema
 
----
+| Tópico | Descrição |
+| :--- | :--- |
+| **O problema é** | O registro de indisciplina atual não é organizado, funcionando de forma lenta e burocrática. |
+| **O que afeta** | Professores, coordenação, direção, alunos e pais. |
+| **O impacto do problema é** | Falta de controle efetivo, perda de informações importantes e dificuldade dos pais em acompanhar o que aconteceu. |
+| **Uma solução seria** | Um sistema integrado ao SUAP que registre as ocorrências de forma simples, centralize o histórico e gere relatórios prontos para assinatura. |
 
-# 3. Usuários e Funções
-| *Usuário* | *Função* |
-|---|---|
-| *Professor* | Registra a ocorrência e descreve o que aconteceu. |
-| *Coordenação* | Avalia o caso e define a medida. |
-| *Direção* | Assina o relatório e confirma a decisão. |
-| *Aluno* | Vê suas ocorrências e medidas aplicadas. |
-| *Responsável* | Acompanha as ocorrências do filho e confirma ciência. |
+<br>
+
+### 2.2 Problemas a serem resolvidos
+
+| Problema | Descrição |
+| :--- | :--- |
+| **Falta de centralização** | Atualmente, cada professor ou setor registra as ocorrências de um jeito diferente (papel, planilhas, etc.), dificultando a consolidação. |
+| **Comunicação ruim** | Pais e alunos não possuem um canal oficial e direto para acompanhar as ocorrências e as medidas aplicadas. |
+| **Processo lento** | A formalização dos casos, a comunicação com os pais e a aplicação de medidas demoram para serem concluídas. |
 
 ---
 
-# 4. Visão Geral do Produto
-Usa o login do SUAP e os dados de alunos e turmas já cadastrados.
-Tudo online, com opção de imprimir relatório oficial com espaço para assinatura.
+## 3. Descrição da Parte Interessada (Stakeholders)
+
+As principais partes interessadas no projeto são:
+
+* **Instituição (IFPI):** Espera padronizar o registro de indisciplina, ter dados centralizados para relatórios e reduzir o tempo gasto com burocracia.
+* **Equipe Pedagógica (Servidores):** Busca uma ferramenta ágil para registrar ocorrências, consultar históricos e formalizar o processo de forma rápida, eliminando a papelada.
+* **Corpo Discente (Alunos):** Deseja transparência sobre seus registros e o andamento das medidas aplicadas.
+* **Pais e Responsáveis:** Querem ser notificados e ter um canal oficial para acompanhar a vida acadêmica e disciplinar dos filhos.
+
+### 3.1 Usuários
+
+| Usuário | Descrição (Função no sistema) |
+| :--- | :--- |
+| **Professor** | Registra a ocorrência inicial e descreve o que aconteceu. |
+| **Coordenação** | Avalia o caso registrado pelo professor e define a medida disciplinar ou pedagógica. |
+| **Direção** | Assina o relatório final (digital ou fisicamente) e confirma a decisão. Tem visão gerencial. |
+| **Aluno** | Visualiza seu próprio histórico de ocorrências e as medidas aplicadas. |
+| **Responsável** | Acompanha as ocorrências do aluno sob sua responsabilidade e confirma a ciência dos fatos. |
 
 ---
 
-# 5. Funcionalidades Principais
-  Cadastro rápido (aluno, turma, data, tipo, descrição curta).
-  Histórico automático por aluno.
-  Relatório impresso (PDF) com cabeçalho do IFPI e assinaturas.
-  Notificação para aluno e responsável.
-  Contador de reincidência.
-  Painel simples por turma ou tipo.
-  Campo para o responsável marcar ciente.
-  QR Code no relatório para verificação digital.
+## 4. Visão Geral do Produto
+
+### 4.1 Perspectiva do Produto
+
+O sistema será um **módulo interno do SUAP**. Ele utilizará a base de dados existente do SUAP para autenticação (login e senha) e para consumir dados já cadastrados de alunos, turmas, servidores e responsáveis.
+
+Tudo funcionará online, com a opção de gerar relatórios oficiais em PDF (com cabeçalho do IFPI) e espaço para assinaturas, caso a impressão seja necessária.
+
+### 4.2 Resumo dos Recursos
+
+O módulo permitirá o **registro rápido** de ocorrências pelos professores, gerando um **histórico centralizado** por aluno. O sistema emitirá **relatórios em PDF** padronizados para assinatura e enviará **notificações automáticas** aos pais, que poderão **confirmar a ciência** da ocorrência diretamente pela plataforma.
 
 ---
 
-# 6. Restrições
-  Telas simples e fáceis de usar.
-  Acesso por perfil (professor, coordenação, direção, aluno, responsável).
-  Dados protegidos; só quem precisa vê.
-  Relatório A4 padrão IFPI.
+## 5. Recursos do Produto (Funcionalidades)
+
+| Recurso | Descrição |
+| :--- | :--- |
+| **Registro de Ocorrência** | Cadastro rápido da ocorrência (selecionando aluno, turma, data, tipo de indisciplina e descrição curta). |
+| **Histórico do Aluno** | Geração automática de um histórico centralizado por aluno, listando todas as ocorrências e medidas. |
+| **Geração de Relatório** | Emissão de um relatório formal em PDF (padrão IFPI) com os detalhes do caso e campos para assinatura. |
+| **Sistema de Notificação** | Envio de notificação (via SUAP ou e-mail) para o aluno e o responsável quando uma nova ocorrência for registrada ou atualizada. |
+| **Contador de Reincidência**| O sistema contabiliza automaticamente a reincidência de ocorrências para um mesmo aluno. |
+| **Dashboard (Painel)** | Exibição de um painel simples com estatísticas (ex: ocorrências por turma ou por tipo). |
+| **Confirmação de Ciência** | Disponibiliza um campo (checkbox ou botão) para o responsável marcar que está ciente da ocorrência. |
+| **Verificação de Documento** | Inclusão de um QR Code único no relatório PDF para verificação digital da autenticidade do documento. |
+
+---
+
+## 6. Restrições
+
+### 6.1 Restrições de Design
+
+* As telas devem ser simples, intuitivas e fáceis de usar, seguindo a identidade visual padrão do SUAP.
+* O relatório final gerado deve ser em formato A4, seguindo o padrão oficial de documentos do IFPI.
+
+### 6.2 Restrições de Segurança
+
+* O acesso deve ser restrito por perfil de usuário (professor, coordenação, direção, aluno, responsável).
+* Os dados das ocorrências são sensíveis e protegidos; cada usuário só pode visualizar as informações pertinentes ao seu nível de acesso.
+
+### 6.3 Restrições de Metodologia (Processos e Ferramentas)
+
+* O módulo deve ser desenvolvido utilizando a stack tecnológica padrão do SUAP (prioritariamente **Python/Django**).
+* A integração deve usar as APIs e o banco de dados existentes do SUAP (autenticação, dados de alunos, etc.).
+* O desenvolvimento deve seguir as normas de segurança e T.I. estabelecidas pela reitoria do IFPI.
+
+---
+
+## 7. Fluxo do Processo
+
+O fluxo básico de uma ocorrência será:
+
+1.  O **Professor** presencia um ato de indisciplina, acessa o SUAP, localiza o aluno e preenche o formulário de "Registrar Ocorrência".
+2.  O sistema salva o registro e **notifica automaticamente** a **Coordenação** e o **Responsável** pelo aluno.
+3.  A **Coordenação** acessa seu painel, analisa a nova ocorrência, define a medida pedagógica/disciplinar e atualiza o status (ex: "Medida aplicada").
+4.  O **Responsável** acessa o SUAP, lê os detalhes da ocorrência e marca a opção "Confirmar Ciência".
+5.  A **Coordenação** ou **Direção** pode, a qualquer momento, gerar o relatório PDF consolidado para arquivamento, impressão ou assinatura.
+6.  O **Aluno** pode consultar seu próprio histórico de ocorrências e o status de cada uma.
