@@ -31,7 +31,7 @@ A solução visa facilitar o trabalho dos servidores (professores, coordenação
 
 ---
 
-## 3. Descrição da Parte Interessada (Stakeholders)
+## 3. Descrição da Parte Interessada e do Usuário
 
 As principais partes interessadas no projeto são:
 
@@ -40,7 +40,7 @@ As principais partes interessadas no projeto são:
 * **Corpo Discente (Alunos):** Deseja transparência sobre seus registros e o andamento das medidas aplicadas.
 * **Pais e Responsáveis:** Querem ser notificados e ter um canal oficial para acompanhar a vida acadêmica e disciplinar dos filhos.
 
-### 3.1 Usuários
+### 3.1 Resumo das partes interessadas
 
 | Usuário | Descrição (Função no sistema) |
 | :--- | :--- |
@@ -51,6 +51,12 @@ As principais partes interessadas no projeto são:
 | **Responsável** | Acompanha as ocorrências do aluno sob sua responsabilidade e confirma a ciência dos fatos. |
 
 ---
+### 3.2 Resumo dos Usúarios
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
 
 ## 4. Visão Geral do Produto
 
@@ -81,19 +87,22 @@ O módulo permitirá o **registro rápido** de ocorrências pelos professores, g
 
 ---
 
-## 6. Restrições
+## 6. Casos de Uso
 
-### 6.1 Restrições de Design
+### 6.1 Diagramas de Casos de Uso
+
+
+### 6.2 Fluxos de Caso de Uso
 
 * As telas devem ser simples, intuitivas e fáceis de usar, seguindo a identidade visual padrão do SUAP.
 * O relatório final gerado deve ser em formato A4, seguindo o padrão oficial de documentos do IFPI.
 
-### 6.2 Restrições de Segurança
+## 7. restrições
 
 * O acesso deve ser restrito por perfil de usuário (professor, coordenação, direção, aluno, responsável).
 * Os dados das ocorrências são sensíveis e protegidos; cada usuário só pode visualizar as informações pertinentes ao seu nível de acesso.
 
-### 6.3 Restrições de Metodologia (Processos e Ferramentas)
+### 7.1  Restrições de Design
 
 * O módulo deve ser desenvolvido utilizando a stack tecnológica padrão do SUAP (prioritariamente **Python/Django**).
 * A integração deve usar as APIs e o banco de dados existentes do SUAP (autenticação, dados de alunos, etc.).
@@ -101,7 +110,11 @@ O módulo permitirá o **registro rápido** de ocorrências pelos professores, g
 
 ---
 
-## 7. Fluxo do Processo
+### 7.2 Restrições de segurança
+
+### 7.3  Restrições de Metodologia(Processos e Ferramentas)
+
+## 8 Fluxo do Processo
 
 O fluxo básico de uma ocorrência será:
 
