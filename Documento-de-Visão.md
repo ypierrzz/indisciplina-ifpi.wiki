@@ -2,13 +2,13 @@
 
 ## 1. Escopo do Projeto
 
-Este documento descreve o escopo de um novo módulo a ser integrado ao SUAP (Sistema Unificado de Administração Pública) para o IFPI. O objetivo é **registrar e acompanhar casos de indisciplina**, simplificando os processos de registro, acompanhamento e geração de relatórios.
-
-A solução visa facilitar o trabalho dos servidores (professores, coordenação, direção) e aumentar a transparência para alunos e seus responsáveis.
+O Sistema Integrado de Gestão Disciplinar é uma implementação futura no suap (Sistema Unificado de Administração Pública) concebido para centralizar e automatizar o processo de registro, documentação, notificação e andamento de infrações disciplinares no IFPI. O sistema visa delimitar as características do projeto, garantindo que os setores da Instituição, a coordenação e os pais tenham acesso, cada um com um nível de acesso limitado, exceto pela coordenação, que teria total acesso. O objetivo principal é trazer uma gestão mais fluida ao trabalho da coordenação A solução visa facilitar o trabalho dos servidores (professores, coordenação, direção) e aumentar a transparência para alunos e seus responsáveis.
 
 ---
 
 ## 2. Problema
+
+Existe uma demora considerável para que pais ou responsáveis tomem conhecimento das infrações cometidas pelos alunos. A coordenação acaba não dando conta, pois precisa registrar cada ocorrência no SUAP e ainda lidar com a montagem e o controle de uma extensa papelada, que segue em movimento de setor em setor
 
 ### 2.1 Instrução do Problema
 
