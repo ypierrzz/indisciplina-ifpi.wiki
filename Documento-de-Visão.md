@@ -23,7 +23,7 @@ O processo disciplinar no IFPI é despadronizado: cada setor registra e encaminh
 
 ---
 
-## 2.2 Problemas a serem resolvidos
+### 2.2 Problemas a serem resolvidos
 
 | Problema | Descrição |
 |---|---|
@@ -40,7 +40,7 @@ O módulo de indisciplina envolve vários participantes do processo escolar. Cad
 
 ---
 
-## 3.1 Resumo das partes interessadas
+### 3.1 Resumo das partes interessadas
 
 | Nome | Descrição | Função |
 |---|---|---|
@@ -54,7 +54,7 @@ O módulo de indisciplina envolve vários participantes do processo escolar. Cad
 
 ---
 
-## 3.2 Resumo dos usuários
+### 3.2 Resumo dos usuários
 
 | Nome | Descrição |
 |---|---|
@@ -74,13 +74,13 @@ O produto será um módulo disciplinar integrado ao SUAP com a finalidade de **p
 
 ---
 
-## 4.1 Perspectiva do Produto
+### 4.1 Perspectiva do Produto
 
 O módulo nasce para organizar o que já existe no regimento institucional, sem inventar regra nova. Seu papel é dar **ordem, unidade e transparência** ao processo disciplinar: registro completo na origem, etapas definidas por setor, prazos controlados, documentação única e comunicação formal com responsáveis. Com isso, a coordenação deixa de refazer trabalho, os setores recebem casos consistentes e a instituição passa a ter segurança para decidir e sustentar qualquer medida aplicada.
 
 ---
 
-## 4.2 Resumo dos Recursos
+### 4.2 Resumo dos Recursos
 
 O sistema contará com recursos que garantem padrão e controle do início ao fim: formulário único de ocorrência com classificação guiada por gravidade, tramitação digital por etapas obrigatórias, checklists por tipo de infração, controle de prazos com alertas automáticos, geração de documentos oficiais em PDF no modelo institucional, histórico disciplinar em linha do tempo por aluno e por turma, notificação formal aos responsáveis com confirmação de ciência, e logs de auditoria para registrar todas as ações realizadas. Esses recursos asseguram um processo uniforme, rápido e comprovável, reduzindo retrabalho e evitando interpretações diferentes entre setores.
 
@@ -107,13 +107,18 @@ O sistema contará com recursos que garantem padrão e controle do início ao fi
 
 ## 6. Casos de Uso
 
-### 6.1 Diagramas de Casos de Uso
+A seção a seguir apresenta os casos de uso do módulo disciplinar, mostrando como cada ator interage com o sistema dentro de um fluxo único e padronizado. 
+
+### 6.1 Diagrama de Casos de Uso
+
+<img width="790" height="322" alt="casodeuso1 drawio" src="https://github.com/user-attachments/assets/6a93ae1f-dfd1-4a18-9189-b757fff6e713" />
+
+***
 
 
 ### 6.2 Fluxos de Caso de Uso
 
-* As telas devem ser simples, intuitivas e fáceis de usar, seguindo a identidade visual padrão do SUAP.
-* O relatório final gerado deve ser em formato A4, seguindo o padrão oficial de documentos do IFPI.
+O fluxo começa quando o **professor/servidor registra a ocorrência padronizada** no sistema, descrevendo o fato de forma objetiva e anexando o que for necessário. Em seguida, ainda na origem, a ocorrência é **classificada quanto ao grau** (leve, média ou grave) conforme o regimento, para que o caso já entre no padrão correto. Depois disso, a **coordenação recebe o registro**, revisa as informações e dá andamento ao processo, colocando a ocorrência para **tramitar por etapas** dentro do módulo, seguindo a ordem institucional definida (coordenação > pedagógico/apoio > diretorias, quando cabível). Durante a tramitação, o sistema **gera o documento oficial em PDF** no modelo do campus, mantendo a mesma estrutura para todo tipo de caso. Com o documento formal pronto e o fluxo em andamento, a coordenação **notifica os responsáveis**, enviando o aviso pelos canais institucionais e registrando essa comunicação no sistema. Ao receber a notificação, o responsável acessa o módulo e **confirma ciência da ocorrência**, ficando registrada data e hora dessa confirmação, o que garante prova formal de que a família foi informada. Nos casos em que a gravidade exige decisão superior, a ocorrência chega às diretorias, que consultam o registro e o **histórico disciplinar** do aluno para manter coerência com situações anteriores; a partir disso, a direção competente **delibera a medida disciplinar** prevista no regimento e **assina o documento oficial** dentro do sistema. Concluídas as etapas e registrada a decisão final, a coordenação **encerra a ocorrência**, deixando todo o processo arquivado no histórico do aluno e disponível para consulta futura conforme permissão de acesso.
 
 ## 7. restrições
 
@@ -142,3 +147,8 @@ O fluxo básico de uma ocorrência será:
 4.  O **Responsável** acessa o SUAP, lê os detalhes da ocorrência e marca a opção "Confirmar Ciência".
 5.  A **Coordenação** ou **Direção** pode, a qualquer momento, gerar o relatório PDF consolidado para arquivamento, impressão ou assinatura.
 6.  O **Aluno** pode consultar seu próprio histórico de ocorrências e o status de cada uma.
+***
+
+***
+
+***
