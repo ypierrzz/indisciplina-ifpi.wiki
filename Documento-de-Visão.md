@@ -4,7 +4,6 @@
 
 Este projeto propõe um módulo integrado ao SUAP para padronizar, registrar e acompanhar ocorrências disciplinares de alunos no IFPI. A coordenação concentra o controle do processo, enquanto professores, setores pedagógicos, diretorias e responsáveis legais acessam apenas as partes que lhes cabem. 
 O sistema substitui a tramitação manual por um fluxo digital único, com histórico completo e comunicação formal.
----
 
 ## 2. Problema
 
@@ -12,22 +11,26 @@ O processo disciplinar no IFPI é despadronizado: cada setor registra e encaminh
 
 ### 2.1 Instrução do Problema
 
-| Tópico | Descrição |
-| :--- | :--- |
-| **O problema é** | O registro de indisciplina atual não é organizado, funcionando de forma lenta e burocrática. |
-| **O que afeta** | Professores, coordenação, direção, alunos e pais. |
-| **O impacto do problema é** | Falta de controle efetivo, perda de informações importantes e dificuldade dos pais em acompanhar o que aconteceu. |
-| **Uma solução seria** | Um sistema integrado ao SUAP que registre as ocorrências de forma simples, centralize o histórico e gere relatórios prontos para assinatura. |
+| **O problema é** | **Descrevendo o problema** |
+| --- | --- |
+| Hoje o processo disciplinar não segue um padrão único. Cada setor registra, encaminha e decide de um jeito, e isso vira retrabalho e sensação de injustiça. |As ocorrências chegam e são tratadas de formas diferentes dependendo de quem recebe e de onde passam. Falta um roteiro institucional claro: uns documentam muito, outros quase nada; uns encaminham rápido, outros travam. No fim, a coordenação precisa “remendar” o processo, juntando informações soltas para tentar dar coerência ao caso. |
+| **O que acontece** | **Descrever o que afeta, quem afeta** |
+| O professor relata a situação de uma forma, a coordenação lança no SUAP com outro formato, e os setores seguintes pedem documentos ou passos diferentes. Cada ocorrência vira um improviso novo. | Isso pesa direto na coordenação e nos professores, que perdem tempo refazendo registro e correndo atrás de informação. Afeta também a equipe pedagógica e a direção, que recebem casos incompletos ou fora de ordem. Pais/responsáveis ficam confusos porque recebem versões diferentes do mesmo fato, e o aluno sente que o tratamento muda conforme o setor. |
+| **O impacto do problema é** | **Que prejuízo causa** |
+| A falta de padrão enfraquece o processo, atrasa decisões e abre margem para contestação. | A escola passa imagem de desorganização e injustiça. Medidas disciplinares ficam frágeis porque não há histórico claro e único. Isso desgasta a relação com a família, aumenta conflitos em reuniões e pode até anular providências por falta de registro correto e rastreável. |
+| **Uma solução seria** | **Descreva a sua solução** | 
+| Implantar um módulo disciplinar padronizado, integrado ao SUAP, para organizar todo o fluxo. | A ideia central é criar, dentro do SUAP, uma ferramenta de gestão disciplinar que unifique e formalize o tratamento de ocorrências, eliminando soluções ad hoc. O ponto de partida seria um formulário eletrônico padrão, preenchido por docentes ou servidores, contendo informações essenciais (data, hora, local, turma, aluno, descrição do fato, testemunhas e provas), assegurando a consistência dos relatos. Após o registro, o sistema orientaria a classificação da ocorrência (leve, média ou grave), conforme as normas do IFPI, através de opções predefinidas para evitar divergências. A ocorrência então seguiria um fluxo digital sequencial, com atribuições claras: a coordenação analisa e pode pedir mais informações, o setor pedagógico ou de assistência estudantil emite pareceres educativos, e a direção atua apenas em casos graves. Cada fase teria um checklist obrigatório e prazos, impedindo que setores ignorem etapas ou adotem práticas não padronizadas; atrasos geram alertas automáticos para a coordenação. O sistema também criaria documentos oficiais em PDF (advertências, termos de ciência, relatórios e decisões), preenchidos automaticamente com os dados do registro, garantindo uniformidade. Todo o histórico disciplinar seria armazenado em uma linha do tempo por aluno e turma, acessível por diferentes perfis, facilitando decisões futuras embasadas em dados consistentes. Na comunicação com as famílias, o sistema enviaria notificações formais aos responsáveis, logo após a validação da coordenação, por canais oficiais (e-mail, WhatsApp institucional ou ambos), registrando o recebimento com data e hora; em caso de ausência de resposta, o sistema permite novas tentativas e registra a impossibilidade de contato. Por fim, o sistema manteria um registro detalhado de todas as ações (quem registrou, alterou, encaminhou e decidiu), assegurando a rastreabilidade e protegendo a instituição em eventuais contestações. Dessa forma, o IFPI terá um processo disciplinar unificado, ágil, justo e documentado, reduzindo a burocracia e aumentando a segurança institucional. | 
 
-<br>
+---
 
-### 2.2 Problemas a serem resolvidos
+## 2.2 Problemas a serem resolvidos
 
 | Problema | Descrição |
-| :--- | :--- |
-| **Falta de centralização** | Atualmente, cada professor ou setor registra as ocorrências de um jeito diferente (papel, planilhas, etc.), dificultando a consolidação. |
-| **Comunicação ruim** | Pais e alunos não possuem um canal oficial e direto para acompanhar as ocorrências e as medidas aplicadas. |
-| **Processo lento** | A formalização dos casos, a comunicação com os pais e a aplicação de medidas demoram para serem concluídas. |
+|---|---|
+| Despadronização do processo disciplinar | Cada setor registra e encaminha ocorrências de um jeito. Isso faz casos parecidos terem tratamentos diferentes, gera sensação de injustiça e obriga a coordenação a ajustar o processo no meio do caminho. |
+| Retrabalho e sobrecarga da coordenação | Sem padrão único, muitas ocorrências chegam incompletas ou fora do formato esperado. A coordenação perde tempo pedindo complemento, reescrevendo relatos e reorganizando documentação. |
+| Tramitação lenta e sem controle claro | O fluxo passa por vários setores sem roteiro oficial e sem prazos definidos. Isso causa demora, casos parados e dificuldade de saber em que etapa cada ocorrência está. |
+| Histórico disciplinar disperso e pouco rastreável | Informações ficam espalhadas em papel, e-mail ou anotações. Sem uma linha do tempo única, decisões futuras ficam frágeis e o campus perde força para sustentar medidas em caso de contestação. |
 
 ---
 
