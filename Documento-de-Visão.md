@@ -34,32 +34,40 @@ O processo disciplinar no IFPI é despadronizado: cada setor registra e encaminh
 
 ---
 
-## 3. Descrição da Parte Interessada e do Usuário
+## 3. Descrição das Partes Interessadas e dos Usuários
 
-As principais partes interessadas no projeto são:
-
-* **Instituição (IFPI):** Espera padronizar o registro de indisciplina, ter dados centralizados para relatórios e reduzir o tempo gasto com burocracia.
-* **Equipe Pedagógica (Servidores):** Busca uma ferramenta ágil para registrar ocorrências, consultar históricos e formalizar o processo de forma rápida, eliminando a papelada.
-* **Corpo Discente (Alunos):** Deseja transparência sobre seus registros e o andamento das medidas aplicadas.
-* **Pais e Responsáveis:** Querem ser notificados e ter um canal oficial para acompanhar a vida acadêmica e disciplinar dos filhos.
-
-### 3.1 Resumo das partes interessadas
-
-| Usuário | Descrição (Função no sistema) |
-| :--- | :--- |
-| **Professor** | Registra a ocorrência inicial e descreve o que aconteceu. |
-| **Coordenação** | Avalia o caso registrado pelo professor e define a medida disciplinar ou pedagógica. |
-| **Direção** | Assina o relatório final (digital ou fisicamente) e confirma a decisão. Tem visão gerencial. |
-| **Aluno** | Visualiza seu próprio histórico de ocorrências e as medidas aplicadas. |
-| **Responsável** | Acompanha as ocorrências do aluno sob sua responsabilidade e confirma a ciência dos fatos. |
+O módulo de indisciplina envolve vários participantes do processo escolar. Cada um tem responsabilidades bem definidas dentro de um fluxo disciplinar único, evitando interpretações diferentes e garantindo que toda ocorrência siga o mesmo caminho institucional.
 
 ---
-### 3.2 Resumo dos Usúarios
 
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+## 3.1 Resumo das partes interessadas
+
+| Nome | Descrição | Função |
+|---|---|---|
+| Docentes / Servidores | São quem presencia ou identifica a conduta inadequada no dia a dia. Precisam de um meio oficial para registrar o fato sem ambiguidade. | Abrir ocorrências no padrão do sistema, anexar evidências e fornecer relato objetivo para dar base ao processo. |
+| Coordenação de Curso / Setor Disciplinar | Centro do processo disciplinar. Hoje sofre com retrabalho por falta de padrão entre setores. | Revisar e validar registros, enquadrar a ocorrência conforme regimento, encaminhar para os setores corretos e garantir que o fluxo siga sem falhas. |
+| Setores Pedagógicos e de Apoio (Pedagógico, Assistência Estudantil, CAEE/NAPNE quando houver) | Atuam quando o caso exige orientação educativa, mediação ou acompanhamento contínuo. | Emitir parecer pedagógico, propor medidas educativas, registrar acompanhamento e orientar a coordenação em situações específicas. |
+| Diretoria de Ensino | Responsável por zelar pelo cumprimento das normas acadêmicas e disciplinares. | Avaliar ocorrências encaminhadas, registrar parecer institucional e autorizar medidas conforme o regimento. |
+| Diretoria Geral | Instância final em casos graves que precisam de decisão superior. | Deliberar sobre sanções previstas para ocorrências graves, com base no histórico completo e na tramitação registrada no módulo. |
+| Pais / Responsáveis Legais | Precisam ser informados com clareza e dentro do prazo, para participar do processo educativo do aluno. | Receber notificação oficial, tomar ciência formal do ocorrido e responder quando houver convocação institucional. |
+| Aluno | Envolvido diretamente na ocorrência, devendo ter acesso controlado ao que a instituição permitir. | Visualizar orientações e decisões autorizadas, acompanhando o processo sem acesso a partes restritas. |
+
+---
+
+## 3.2 Resumo dos usuários
+
+| Nome | Descrição |
+|---|---|
+| Coordenação | Usuário principal do módulo. Controla o fluxo completo das ocorrências, desde a validação até o encerramento. |
+| Docentes / Servidores | Usuários registradores. Inserem ocorrências no formulário padrão e acompanham o andamento do que abriram. |
+| Setores Pedagógicos e de Apoio | Usuários de análise educativa. Consultam casos encaminhados e inserem pareceres e registros de acompanhamento. |
+| Diretorias (Ensino e Geral) | Usuários decisores. Acessam histórico e documentos para deliberar medidas conforme o regimento. |
+| Pais / Responsáveis | Usuários externos com acesso limitado. Apenas recebem notificações, consultam o resumo autorizado e confirmam ciência. |
+| Aluno | Usuário com acesso restrito de leitura, somente ao conteúdo liberado pela instituição. |
+
+
+
+---
 
 ## 4. Visão Geral do Produto
 
