@@ -2,13 +2,13 @@
 
 ## 1. Escopo do Projeto
 
-O Sistema Integrado de Gestão Disciplinar é uma implementação futura no suap (Sistema Unificado de Administração Pública) concebido para centralizar e automatizar o processo de registro, documentação, notificação e andamento de infrações disciplinares no IFPI. O sistema visa delimitar as características do projeto, garantindo que os setores da Instituição, a coordenação e os pais tenham acesso, cada um com um nível de acesso limitado, exceto pela coordenação, que teria total acesso. O objetivo principal é trazer uma gestão mais fluida ao trabalho da coordenação A solução visa facilitar o trabalho dos servidores (professores, coordenação, direção) e aumentar a transparência para alunos e seus responsáveis.
-
+Este projeto propõe um módulo integrado ao SUAP para padronizar, registrar e acompanhar ocorrências disciplinares de alunos no IFPI. A coordenação concentra o controle do processo, enquanto professores, setores pedagógicos, diretorias e responsáveis legais acessam apenas as partes que lhes cabem. 
+O sistema substitui a tramitação manual por um fluxo digital único, com histórico completo e comunicação formal.
 ---
 
 ## 2. Problema
 
-Existe uma demora considerável para que pais ou responsáveis tomem conhecimento das infrações cometidas pelos alunos. A coordenação acaba não dando conta, pois precisa registrar cada ocorrência no SUAP e ainda lidar com a montagem e o controle de uma extensa papelada, que segue em movimento de setor em setor
+O processo disciplinar no IFPI é despadronizado: cada setor registra e encaminha ocorrências de um jeito. Isso cria retrabalho, demora e sensação de injustiça, porque casos parecidos acabam recebendo tratamentos diferentes. Além disso, o histórico do aluno fica disperso, sem linha do tempo clara, e a coordenação perde tempo tentando juntar informações, documentos e assinaturas. Quando a comunicação com responsáveis chega tarde, a confiança no processo cai e aumentam os conflitos e contestações.
 
 ### 2.1 Instrução do Problema
 
