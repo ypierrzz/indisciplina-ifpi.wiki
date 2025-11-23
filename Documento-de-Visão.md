@@ -68,33 +68,40 @@ O módulo de indisciplina envolve vários participantes do processo escolar. Cad
 
 
 ---
-
 ## 4. Visão Geral do Produto
 
-### 4.1 Perspectiva do Produto
-
-O sistema será um **módulo interno do SUAP**. Ele utilizará a base de dados existente do SUAP para autenticação (login e senha) e para consumir dados já cadastrados de alunos, turmas, servidores e responsáveis.
-
-Tudo funcionará online, com a opção de gerar relatórios oficiais em PDF (com cabeçalho do IFPI) e espaço para assinaturas, caso a impressão seja necessária.
-
-### 4.2 Resumo dos Recursos
-
-O módulo permitirá o **registro rápido** de ocorrências pelos professores, gerando um **histórico centralizado** por aluno. O sistema emitirá **relatórios em PDF** padronizados para assinatura e enviará **notificações automáticas** aos pais, que poderão **confirmar a ciência** da ocorrência diretamente pela plataforma.
+O produto será um módulo disciplinar integrado ao SUAP com a finalidade de **padronizar todo o tratamento de ocorrências** no IFPI. A proposta é transformar um processo hoje desigual e improvisado em um fluxo único, rastreável e justo, garantindo que casos semelhantes sejam registrados e encaminhados do mesmo jeito, com histórico claro e documentação oficial gerada pelo sistema.
 
 ---
 
+## 4.1 Perspectiva do Produto
+
+O módulo nasce para organizar o que já existe no regimento institucional, sem inventar regra nova. Seu papel é dar **ordem, unidade e transparência** ao processo disciplinar: registro completo na origem, etapas definidas por setor, prazos controlados, documentação única e comunicação formal com responsáveis. Com isso, a coordenação deixa de refazer trabalho, os setores recebem casos consistentes e a instituição passa a ter segurança para decidir e sustentar qualquer medida aplicada.
+
+---
+
+## 4.2 Resumo dos Recursos
+
+O sistema contará com recursos que garantem padrão e controle do início ao fim: formulário único de ocorrência com classificação guiada por gravidade, tramitação digital por etapas obrigatórias, checklists por tipo de infração, controle de prazos com alertas automáticos, geração de documentos oficiais em PDF no modelo institucional, histórico disciplinar em linha do tempo por aluno e por turma, notificação formal aos responsáveis com confirmação de ciência, e logs de auditoria para registrar todas as ações realizadas. Esses recursos asseguram um processo uniforme, rápido e comprovável, reduzindo retrabalho e evitando interpretações diferentes entre setores.
+
+---
 ## 5. Recursos do Produto (Funcionalidades)
 
-| Recurso | Descrição |
-| :--- | :--- |
-| **Registro de Ocorrência** | Cadastro rápido da ocorrência (selecionando aluno, turma, data, tipo de indisciplina e descrição curta). |
-| **Histórico do Aluno** | Geração automática de um histórico centralizado por aluno, listando todas as ocorrências e medidas. |
-| **Geração de Relatório** | Emissão de um relatório formal em PDF (padrão IFPI) com os detalhes do caso e campos para assinatura. |
-| **Sistema de Notificação** | Envio de notificação (via SUAP ou e-mail) para o aluno e o responsável quando uma nova ocorrência for registrada ou atualizada. |
-| **Contador de Reincidência**| O sistema contabiliza automaticamente a reincidência de ocorrências para um mesmo aluno. |
-| **Dashboard (Painel)** | Exibição de um painel simples com estatísticas (ex: ocorrências por turma ou por tipo). |
-| **Confirmação de Ciência** | Disponibiliza um campo (checkbox ou botão) para o responsável marcar que está ciente da ocorrência. |
-| **Verificação de Documento** | Inclusão de um QR Code único no relatório PDF para verificação digital da autenticidade do documento. |
+| Recursos | Descrição |
+|---|---|
+| Registrar ocorrência padronizada | Docentes/servidores registram o fato em um formulário único, com campos obrigatórios (data, local, turma, relato objetivo, envolvidos, testemunhas e anexos). Isso evita versões soltas e garante que toda ocorrência nasça no mesmo padrão. |
+| Classificar gravidade conforme regimento | No ato do registro, o sistema guia a classificação (leve/média/grave) com base no regimento do IFPI, reduzindo interpretações diferentes entre setores. |
+| Validar e complementar ocorrência | A coordenação revisa o registro, pode solicitar ajustes ao registrador e só então libera a ocorrência para seguir no fluxo oficial. |
+| Tramitar por etapas obrigatórias | A ocorrência percorre um caminho digital definido (professor > coordenação > pedagógico/apoio > direção, quando cabível), sem pular setores e sem “atalhos” fora do padrão. |
+| Checklist por tipo de infração | Cada categoria de ocorrência já traz as etapas mínimas e documentos exigidos. O sistema impede avanço se o obrigatório não estiver completo. |
+| Controle de prazos e alertas | Cada etapa tem prazo máximo. Se um setor atrasar, o sistema notifica a coordenação e registra o motivo do atraso. |
+| Gerar documentos oficiais em PDF | O módulo cria automaticamente advertência, termo de ciência, relatório de encaminhamento e decisão final, todos no modelo institucional, prontos para assinatura digital. |
+| Notificar responsáveis legalmente | Responsáveis recebem aviso formal pelos canais instituídos pelo campus (ex.: e-mail/WhatsApp), com resumo autorizado da ocorrência e convocação quando necessária. |
+| Confirmar ciência do responsável | O responsável registra no sistema que tomou conhecimento do caso, com data e hora, deixando prova formal e evitando alegação de “não fui avisado”. |
+| Histórico disciplinar em linha do tempo | O sistema mantém o histórico completo do aluno e da turma, organizado por período, facilitando decisões consistentes em casos recorrentes. |
+| Relatórios gerenciais simples | Gera relatórios por aluno, turma, tipo de infração e período, ajudando a gestão a identificar padrões e agir de forma preventiva. |
+| Logs de auditoria e perfis de acesso | Toda ação fica registrada (quem criou, alterou, encaminhou e decidiu). O acesso é por perfil, garantindo segurança e conformidade. |
+| Registro educativo prévio (ocorrência leve) | Permite registrar orientações e advertências leves antes de virar punição formal, mostrando que a instituição tentou corrigir o comportamento de forma pedagógica. |
 
 ---
 
