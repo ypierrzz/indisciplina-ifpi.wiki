@@ -120,35 +120,30 @@ A seção a seguir apresenta os casos de uso do módulo disciplinar, mostrando c
 
 O fluxo começa quando o **professor/servidor registra a ocorrência padronizada** no sistema, descrevendo o fato de forma objetiva e anexando o que for necessário. Em seguida, ainda na origem, a ocorrência é **classificada quanto ao grau** (leve, média ou grave) conforme o regimento, para que o caso já entre no padrão correto. Depois disso, a **coordenação recebe o registro**, revisa as informações e dá andamento ao processo, colocando a ocorrência para **tramitar por etapas** dentro do módulo, seguindo a ordem institucional definida (coordenação > pedagógico/apoio > diretorias, quando cabível). Durante a tramitação, o sistema **gera o documento oficial em PDF** no modelo do campus, mantendo a mesma estrutura para todo tipo de caso. Com o documento formal pronto e o fluxo em andamento, a coordenação **notifica os responsáveis**, enviando o aviso pelos canais institucionais e registrando essa comunicação no sistema. Ao receber a notificação, o responsável acessa o módulo e **confirma ciência da ocorrência**, ficando registrada data e hora dessa confirmação, o que garante prova formal de que a família foi informada. Nos casos em que a gravidade exige decisão superior, a ocorrência chega às diretorias, que consultam o registro e o **histórico disciplinar** do aluno para manter coerência com situações anteriores; a partir disso, a direção competente **delibera a medida disciplinar** prevista no regimento e **assina o documento oficial** dentro do sistema. Concluídas as etapas e registrada a decisão final, a coordenação **encerra a ocorrência**, deixando todo o processo arquivado no histórico do aluno e disponível para consulta futura conforme permissão de acesso.
 
-## 7. restrições
+## 7. Restrições
 
-* O acesso deve ser restrito por perfil de usuário (professor, coordenação, direção, aluno, responsável).
-* Os dados das ocorrências são sensíveis e protegidos; cada usuário só pode visualizar as informações pertinentes ao seu nível de acesso.
-
-### 7.1  Restrições de Design
-
-* O módulo deve ser desenvolvido utilizando a stack tecnológica padrão do SUAP (prioritariamente **Python/Django**).
-* A integração deve usar as APIs e o banco de dados existentes do SUAP (autenticação, dados de alunos, etc.).
-* O desenvolvimento deve seguir as normas de segurança e T.I. estabelecidas pela reitoria do IFPI.
+O módulo será pensado para funcionar dentro da realidade do IFPI e das limitações do SUAP. Como a proposta é padronizar o processo disciplinar, o sistema precisa ser simples, rápido e confiável, evitando qualquer coisa que complique o fluxo ou gere novas divergências entre setores.
 
 ---
 
-### 7.2 Restrições de segurança
+### 7.1 Restrições de Design
 
-### 7.3  Restrições de Metodologia(Processos e Ferramentas)
+A interface deve ser direta e padronizada, com os mesmos campos e etapas para todos os usuários. Cada perfil verá apenas o que é necessário para sua função, evitando acesso indevido e interpretações fora do padrão institucional. A confirmação de ciência do responsável precisa ficar evidente e fácil de usar, inclusive em celular, pois é um ponto essencial do processo.
 
-## 8 Fluxo do Processo
+---
 
-O fluxo básico de uma ocorrência será:
+### 7.2 Restrições de Segurança
 
-1.  O **Professor** presencia um ato de indisciplina, acessa o SUAP, localiza o aluno e preenche o formulário de "Registrar Ocorrência".
-2.  O sistema salva o registro e **notifica automaticamente** a **Coordenação** e o **Responsável** pelo aluno.
-3.  A **Coordenação** acessa seu painel, analisa a nova ocorrência, define a medida pedagógica/disciplinar e atualiza o status (ex: "Medida aplicada").
-4.  O **Responsável** acessa o SUAP, lê os detalhes da ocorrência e marca a opção "Confirmar Ciência".
-5.  A **Coordenação** ou **Direção** pode, a qualquer momento, gerar o relatório PDF consolidado para arquivamento, impressão ou assinatura.
-6.  O **Aluno** pode consultar seu próprio histórico de ocorrências e o status de cada uma.
-***
+O sistema lidará com dados sensíveis de estudantes, portanto deve seguir a LGPD. O acesso será feito por CPF/SIAPE e senha, com perfis bem definidos (docente, coordenação, pedagógico, direção, responsável e aluno). Todas as ações relevantes precisam ficar registradas em logs de auditoria (quem fez, quando fez e o que alterou), garantindo rastreabilidade e proteção institucional em caso de contestação.
 
-***
+---
 
-***
+### 7.3 Restrições de Metodologia (Processos e Ferramentas)
+
+O desenvolvimento deve manter documentação clara e contínua do projeto, com requisitos e fluxos alinhados ao regimento interno do IFPI, pois a padronização depende disso. A implementação deve priorizar tecnologias simples e estáveis, compatíveis com o ecossistema SUAP, evitando soluções complexas que atrasem a entrega ou dificultem manutenção futura.
+
+---
+
+## 8. Fluxo do Processo
+
+O fluxo começa com o docente/servidor registrando a ocorrência no formulário padronizado do sistema, já classificando a gravidade conforme o regimento. Em seguida, a coordenação valida o registro e, se necessário, solicita complemento para garantir que o caso siga completo e dentro do padrão. Após validada, a ocorrência tramita digitalmente pelas etapas institucionais obrigatórias; quando houver necessidade educativa, a equipe pedagógica/apoio registra parecer e orientação. Nos casos graves previstos no regimento, a ocorrência chega às diretorias, que consultam o histórico disciplinar e deliberam a medida adequada, assinando o documento oficial gerado pelo módulo. Em paralelo, os responsáveis são notificados formalmente e confirmam ciência no sistema, ficando registrada a prova de comunicação. Com todas as etapas concluídas e a decisão registrada, a coordenação encerra a ocorrência, mantendo o histórico completo e uniforme para futuras análises.
