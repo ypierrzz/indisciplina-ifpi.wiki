@@ -6,7 +6,7 @@ A arquitetura do sistema é baseada no padrão **MVC (Model-View-Controller)**, 
 
 | Camada | Responsabilidade |
 | --- | --- |
-| **Interface (View)** | Telas em HTML/CSS (Bootstrap) integradas ao layout do SUAP para registro e consulta. |
-| **Lógica (Controller)** | Processamento das regras de negócio, validação de reincidências e controle de fluxo entre setores. |
-| **Dados (Model)** | Persistência das infrações, pareceres, assinaturas digitais e histórico disciplinar. |
+| **Interface** | Telas em HTML/CSS integradas ao layout do SUAP para registro e consulta. |
+| **Lógica** | Processamento das regras de negócio, validação de reincidências e controle de fluxo entre setores. |
+| **Dados** | Persistência das infrações, pareceres, assinaturas digitais e histórico disciplinar. |
 
