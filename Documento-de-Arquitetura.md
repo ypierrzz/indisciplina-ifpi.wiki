@@ -10,3 +10,12 @@ A arquitetura do sistema é baseada no padrão **MVC (Model-View-Controller)**, 
 | **Lógica** | Processamento das regras de negócio, validação de reincidências e controle de fluxo entre setores. |
 | **Dados** | Persistência das infrações, pareceres, assinaturas digitais e histórico disciplinar. |
 
+
+## 3. Metas e Restrições de Arquitetura
+Para que o sistema funcione bem no dia a dia do campus, precisamos respeitar alguns pontos técnicos:
+
+*   **Integração Total:** O módulo deve "conversar" diretamente com as tabelas de Aluno e Servidor do SUAP.
+*   **Segurança e Papéis:** O acesso é controlado por perfis. Um professor registra a ocorrência, mas apenas a coordenação pode validar e a direção decidir sobre casos graves.
+*   **Rastreabilidade:** Cada alteração ou assinatura deve gerar um log (registro) de quem fez e quando fez, para evitar contestações legais.
+*   **Disponibilidade:** O sistema deve estar disponível sempre que o SUAP estiver, sem lentidão no registro de fotos ou anexos.
+
