@@ -19,24 +19,3 @@ Para que o sistema funcione bem no dia a dia do campus, precisamos respeitar alg
 *   **Rastreabilidade:** Cada alteração ou assinatura deve gerar um log (registro) de quem fez e quando fez, para evitar contestações legais.
 *   **Disponibilidade:** O sistema deve estar disponível sempre que o SUAP estiver, sem lentidão no registro de fotos ou anexos.
 
-## 4. Visão de Dados (Entidades Principais)
-Abaixo estão as principais informações que o sistema vai gerenciar, organizadas para garantir que nada se perca no processo.
-
-| Entidade | Atributos Principais | Descrição |
-| --- | --- | --- |
-| **Aluno** | ID, Nome, Matrícula, Email, Turma | Dados vindos do SUAP. |
-| **Responsável** | ID, Nome, Email, Telefone, Relação | Contatos para envio de notificações automáticas. |
-| **Infração** | ID, Descrição, Data/Hora, Local, Status | O registro bruto do fato ocorrido. |
-| **Penalidade** | ID, Tipo (Leve, Média, Grave), Prazo, Descrição | Definida pela coordenação conforme o regimento. |
-| **Notificação** | ID, Mensagem, Data de Envio, Status de Leitura | Controle da comunicação com os pais. |
-| **Assinatura** | ID, Usuário, Hash Digital, Data/Hora | Validação eletrônica das autoridades escolares. |
-
-## 5. Mecanismos de Design
-O fluxo disciplinar será controlado por um motor de **Workflow (Fluxo de Trabalho)**. Isso garante que uma ocorrência não "pule" etapas:
-
-1.  **Registro:** Professor preenche o formulário padrão.
-2.  **Triagem:** Coordenação recebe alerta, analisa reincidência e classifica o tipo.
-3.  **Encaminhamento:** O sistema abre acesso para o Pedagógico ou Direção conforme a gravidade.
-4.  **Ciência:** Notificação automática para o aluno e responsáveis.
-5.  **Finalização:** Coleta de assinaturas digitais e arquivamento no prontuário do aluno.
-
